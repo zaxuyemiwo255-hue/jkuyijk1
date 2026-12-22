@@ -1,11 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:26:59.430Z",
+  "updatedAt": "2026-12-22T12:15:24.889Z",
   "apiPool": [
     "https://eue2zigtny64ub.6sync.shop:33551/api",
     "https://4khoj5fzxtvkps.pixy2.shop:33551/api",
     "https://v57115yao44j.3a3e.shop/api",
-    "https://yto0h5p9cozs9t.zeto7.shop/api"
+    "https://yto0h5p9cozs9t.zeto7.shop/api",
+    "https://zfpqv.shop/api"
   ],
   "apkUrl": "https://cdn.szgwjm.com/apk/app-arm64-v8a-202612150237.apk"
 }
